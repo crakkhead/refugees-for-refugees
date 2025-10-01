@@ -1,0 +1,31 @@
+{
+  "title": "Schreib uns – wir antworten! 📩",
+  "text": "Du hast eine Frage? Du brauchst Hilfe? Dann schreibe uns eine Nachricht – einfach und in deiner Sprache. Wir versuchen, dir so schnell wie möglich zu antworten. Keine Namen oder Informationen werden bei uns weitergegeben",
+  "label": {
+    "topic": "Thema deiner Frage❓",
+    "name": "Dein Vorname",
+    "contactMethod": "Wähle eine Kontaktmöglichkeit",
+    "phone": "Deine Handynummer",
+    "email": "Deine Emailadresse",
+    "message": "Deine Nachricht 💬"
+  },
+  "placeholder": {
+    "phone": "+49 1760 1344321",
+    "email": "max.mustermann@gmail.com",
+    "message": "Teile uns mit, womit wir dir helfen können"
+  },
+  "contact": {
+    "email": "E-Mail",
+    "call": "Anruf"
+  },
+  "errors": {
+    "required": "Hier musst du etwas reinschreiben!",
+    "email": "Deine Emailadresse sollte gültig sein, damit wir dich erreichen können.",
+    "messageLength": "Schreibe uns eine vollständige Nachricht!",
+    "noLanguageSupport": "Bitte wähle eine andere Sprache in der Sprachenauswahl. Wir möchten mit dir in deiner Muttersprache schreiben",
+    "admin": "Es ist ein interner Fehler aufgetreten, wenn dieser Fehler bestehen bleibt, schreibe deine Email zu {{email, string}}"
+  },
+  "sendButton": "📤 Nachricht abschicken",
+  "confirmation_message": "Vielen Dank für deine Nachricht! Wir haben deine Anfrage erfolgreich erhalten und bedanken uns für dein Vertrauen. Unser Team wird sie sorgfältig prüfen und sich so bald wie möglich bei dir melden. Wir sind auch weiterhin gerne für dich da.",
+  "back_to_home":"Zurück zur Startseite"
+}

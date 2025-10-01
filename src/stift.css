@@ -1,0 +1,22 @@
+//colors
+$BS_grey_light: #e7e6e6;
+$BS_grey_dark: #c3c2c2;
+$BS_green: #b9ce00;
+$BS_green_background: #b9ce0026;
+$BS_petrol_dark: #145468;
+$BS_petrol_dark_background: #14546899;
+$BS_petrol_light: #1c7596;
+$BS_yellow: #f7df62;
+$BS_red: #c90000;
+
+//font family
+$font-text: 'Montserrat';
+$font-header: 'Lato';
+
+//fontsize desktop
+$font-size-header: x-large;
+$font-size-text: medium;
+
+//fontsize mobile
+$font-size-header-mobile: 16px;
+$font-size-text-mobile: 13px;

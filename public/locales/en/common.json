@@ -1,0 +1,26 @@
+{
+  "title": "Refugees for Refugees",
+  "subtitle": "To help you get started!",
+  "welcome": "Welcome to our website! We provide important information to help you get started in Germany. Whether you need help with authorities, school, work, or health – you’ll find everything important here. The information is easy to understand and available in your own language.",
+  "choose_language": "Please choose your language below:",
+  "help_question": "What do you need help with? Choose your topic:",
+  "topics": [
+   "Getting Started",
+    "Digital Nuremberg",
+    "Financial Assistance",
+    "Housing",
+    "Daycare & School",
+    "Health",
+    "Work & Profession",
+    "Education",
+    "Language Courses",
+    "Other"
+  ],
+  "orgName": "Bürgerstiftung Nürnberg",
+  "about": "About us",
+  "privacy": "Privacy",
+  "followUs": "Follow us on",
+  "about_us_title": "Refugees for Refugees, point of contact for newcomers",
+  "more_about_us_button": "More about us",
+  "about_us_text": "We are refugees ourselves and we help other refugees. We know your questions and concerns. That's why we provide you with important information – in a simple way and in many languages. Our goals: orientation, support, courage. Together we can do it!"
+}

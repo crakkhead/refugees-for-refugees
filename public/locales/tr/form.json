@@ -1,0 +1,30 @@
+{
+    "title": "Bize yaz – cevap verelim! 📩",
+    "text": "Bir sorunuz mu var? Yardıma mı ihtiyacınız var? O zaman bize mesaj yazın – basit ve kendi dilinizde. Size en kısa sürede cevap vermeye çalışacağız.",
+    "label": {
+      "topic": "Sorunuzun konusu❓",
+      "name": "Senin adın",
+      "contactMethod": "Bir iletişim yöntemi seç",
+      "phone": "Telefon numaran",
+      "email": "E-posta adresin",
+      "message": "Mesajınız 💬"
+    },
+    "placeholder": {
+      "phone": "+49 1760 1344321",
+      "email": "max.mustermann@gmail.com",
+      "message": "Nasıl yardımcı olabileceğimizi bize söyleyin."
+    },
+    "contact": {
+        "email": "E-posta",
+        "call": "Telefon"
+    },
+    "errors": {
+      "required": "Buraya bir şey yazmalısın!",
+      "email": "Sana ulaşabilmemiz için e-posta adresin geçerli olmalı.",
+      "messageLength": "Lütfen bize tam bir mesaj yaz!",
+      "admin": "Dahili bir hata oluştu. Hata devam ederse, lütfen e-postanı {{email, string}} adresine gönder."
+    },
+    "sendButton": "📤Mesajı gönder",
+    "confirmation_message": "Mesajınız için teşekkür ederiz! Talebiniz başarıyla alındı ve güveniniz için teşekkür ederiz. Ekibimiz en kısa sürede mesajınızı inceleyecek ve sizinle iletişime geçecektir. Size yardımcı olmak için her zaman buradayız.",
+    "back_to_home": "Ana sayfaya dön"
+}

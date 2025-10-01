@@ -1,0 +1,25 @@
+{
+    "subtitle": "Muttersprachliche Ansprechpartner für Neuankömmlinge",
+    "welcome": "Wir informieren darüber, was wichtig ist in Deutschland, wo du Hilfe bekommen und was du selber tun kannst, damit du gut ankommst.",
+    "choose_language": "Bitte wähle unten deine Sprache aus:",
+    "help_question": "Wobei brauchst du Hilfe? Wähle dein Thema:",
+    "topics": [
+        "Erste Schritte",
+        "Nürnberg Digital",
+        "Finanzielle Hilfen",
+        "Wohnen",
+        "Kita & Schule",
+        "Gesundheit",
+        "Arbeit & Beruf",
+        "Bildung",
+        "Sprachkurse",
+        "Sonstiges"
+    ],
+    "about_us_title": "Refugees for Refugees, Ansprechpartner für Neuankömmlinge",
+    "about_us_text": "Wir sind selbst geflüchtet und kennen deine Probleme und Fragen. Wir wohnen schon einige Zeit in Nürnberg, haben Erfahrungen mit Ämtern und Behörden und wissen, wo man Hilfe bekommen kann. Unsere Erfahrungen wollen wir mit anderen Geflüchteten teilen. Egal ob du Hilfe bei Behörden brauchst, Fragen zu Schule, Arbeit oder Gesundheit, zu Deutsch-Kursen, Wohnungssuche oder finanzieller Unterstützung haben, schreibe uns, wir antworten. Als muttersprachliche Ansprechpartnerinnen und Ansprechpartner informieren wir dich in deiner Muttersprache und suchen gemeinsam mit dir nach Antworten auf deine Fragen.<br /><strong>Hinweis:</strong><br />Wir zeigen keine privaten Fotos oder Namen. Deine Daten sind bei uns sicher.",
+    "more_about_us_button": "Mehr über uns",
+    "orgName": "Bürgerstiftung Nürnberg",
+    "about": "Über uns",
+    "privacy": "Datenschutz",
+    "followUs": "Folge uns auf"
+}

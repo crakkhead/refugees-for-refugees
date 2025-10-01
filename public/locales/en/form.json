@@ -1,0 +1,31 @@
+{
+    "title": "Write to us – we will reply! 📩",
+    "text": "Do you have a question? Do you need help? Then send us a message – simple and in your language. We will try to reply as soon as possible.",
+    "label": {
+      "topic": "Your question topic❓",
+      "name": "Your firstname",
+      "contactMethod": "Choose a contact method",
+      "phone": "Your phone number",
+      "email": "Your email adress",
+      "message": "Your message 💬"
+    },
+    "placeholder": {
+      "phone": "+49 1760 1344321",
+      "email": "john.doe@gmail.com",
+      "message": "Teile uns mit, womit wir dir helfen können"
+    },
+    "contact": {
+      "email": "Email",
+      "call": "Call"
+    },
+    "errors": {
+      "required": "You need to enter something here!",
+      "email": "Your email address should be valid so we can reach you.",
+      "messageLength": "Please write us a complete message!",
+      "noLanguageSupport": "Please choose your another language in the dropdown, we do not support English yet.",
+      "admin": "An internal error has occurred. If this error persists, please send your email to {{email, string}}"
+    },
+    "sendButton": "📤 Send message",
+    "confirmation_message": "Thank you for your message! We have received your request successfully and appreciate your trust. Our team will review it carefully and get back to you as soon as possible. We are always here to support you.",
+    "back_to_home": "Back to home page"
+}
